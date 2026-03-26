@@ -6,7 +6,7 @@
     <title>StyleFlow - Premium Salon Booking & Partner Platform</title>
 
     <!-- PWA Setup -->
-    <link rel="manifest" href="./manifest.json">
+   
     <meta name="theme-color" content="#D4AF37">
     <link rel="apple-touch-icon" href="./icon.svg">
 
@@ -821,11 +821,7 @@
         };
 
         // Register Service Worker
-        if ('serviceWorker' in navigator) {
-            window.addEventListener('load', () => {
-                navigator.serviceWorker.register('./sw.js').catch(err => console.log('SW setup failed', err));
-            });
-        }
+        
 
         const root = ReactDOM.createRoot(document.getElementById('root'));
         root.render(<App />);
